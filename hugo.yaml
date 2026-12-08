@@ -1,6 +1,6 @@
 baseURL: https://blog.mbentley.net/
 title: it's not clutter, just organized chaos
-languageCode: en-us
+locale: en-us
 author: mbentley
 theme: PaperMod
 
@@ -37,7 +37,7 @@ params:
 
 languages:
   en:
-    languageName: "English"
+    label: "English"
     weight: 1
     taxonomies:
       category: categories
